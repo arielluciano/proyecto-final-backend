@@ -1,7 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import 'dotenv/config';
-import conectarDB from './src/db/conexion.js';
+import conectarDB from './src/config/conexion.js'; // Ruta corregida
 import categoryRoutes from './src/routes/categoryRoute.js';
 import productRoutes from './src/routes/productRoute.js';
 
